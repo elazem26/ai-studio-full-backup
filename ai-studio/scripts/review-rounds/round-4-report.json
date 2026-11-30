@@ -1,0 +1,74 @@
+[
+  {
+    "case": "A-single-dress",
+    "resultUrl": "/results/garment-swap-1796055259875-9uhn5q.jpg",
+    "dims": "768x1344",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 2,
+        "ms": 51770,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Gray t-shirt collar and shoulders remain visible underneath the black dress, leaving old outfit residue."
+    }
+  },
+  {
+    "case": "B-two-night-bikini",
+    "resultUrl": "/results/garment-swap-1796055320846-93946k.jpg",
+    "dims": "1344x768",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 1,
+        "ms": 26576,
+        "status": "applied"
+      },
+      {
+        "i": 1,
+        "attempts": 1,
+        "ms": 26947,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Red bikini halter straps from the original outfit remain visible around the right woman's neck, and the dress neckline on the left woman blends oddly with skin, leaving ghosting artifacts."
+    }
+  },
+  {
+    "case": "C-man-suit",
+    "resultUrl": "/results/garment-swap-1796055354426-nseo1d.jpg",
+    "dims": "864x1152",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 1,
+        "ms": 23900,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": false,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Blurred ghosting artifacts around the neckline, translucent tie remnant of the old t-shirt collar, and slight zoom-in versus source."
+    }
+  }
+]

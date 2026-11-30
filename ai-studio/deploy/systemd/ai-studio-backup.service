@@ -1,0 +1,16 @@
+# ai-studio-backup.service — النسخة الاحتياطية اليومية (تشغّل scripts/daily-backup.sh)
+# 4 طبقات: git push + git bundle + أرشيف مصدر + رفع إلى GitHub Releases
+[Unit]
+Description=AI Studio Daily Backup (git push + bundle + source archive + GH release)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=@@USER@@
+Group=@@USER@@
+WorkingDirectory=@@APP_DIR@@
+Environment=GH_UPLOAD=1
+Environment=GH_KEEP=14
+ExecStart=/bin/bash scripts/daily-backup.sh
+TimeoutStartSec=900

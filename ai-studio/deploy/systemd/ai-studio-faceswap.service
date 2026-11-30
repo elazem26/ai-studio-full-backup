@@ -1,0 +1,19 @@
+# ai-studio-faceswap.service — خدمة تبديل الوجه (port 3030)
+# النماذج (~843MB) تُحمَّل ذاتيًا إلى ~/.insightface عند أول استخدام
+[Unit]
+Description=AI Studio Face-Swap Pro (port 3030)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@@USER@@
+Group=@@USER@@
+WorkingDirectory=@@APP_DIR@@
+Environment=PYTHONUNBUFFERED=1
+ExecStart=@@APP_DIR@@/.venv/bin/python mini-services/face-swap-pro/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

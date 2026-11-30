@@ -1,0 +1,19 @@
+# ai-studio-objectremover.service — خدمة إزالة الكائنات (port 3031)
+# بدون نموذج data/models/lama_fp32.onnx تعمل بوضع احتياطي وتُكمل عند توفر النموذج
+[Unit]
+Description=AI Studio Object Remover (port 3031)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@@USER@@
+Group=@@USER@@
+WorkingDirectory=@@APP_DIR@@
+Environment=PYTHONUNBUFFERED=1
+ExecStart=@@APP_DIR@@/.venv/bin/python mini-services/object-remover/server.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

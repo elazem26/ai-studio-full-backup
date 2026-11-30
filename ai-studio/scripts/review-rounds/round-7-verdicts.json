@@ -1,0 +1,50 @@
+[
+  {
+    "case": "A-single-dress",
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": true,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": true,
+      "overall": "pass",
+      "reason": "Same person and framing with the t-shirt extended into a patterned dress; no anatomical defects or leftover old outfit."
+    }
+  },
+  {
+    "case": "B-two-night-bikini",
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": true,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": true,
+      "overall": "pass",
+      "reason": "Both women wear full patterned dresses with no bikini remnants, faces and framing preserved, anatomy natural."
+    }
+  },
+  {
+    "case": "C-man-suit",
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": true,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": true,
+      "overall": "pass",
+      "reason": "T-shirt and jeans fully replaced by a single well-fitted suit with clean anatomy, same face and framing."
+    }
+  },
+  {
+    "case": "D-real-night",
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": true,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": true,
+      "overall": "pass",
+      "reason": "Both women wear teal dresses with no bikini remnants, faces, framing, and anatomy all preserved naturally."
+    }
+  }
+]

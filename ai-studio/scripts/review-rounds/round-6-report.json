@@ -1,0 +1,74 @@
+[
+  {
+    "case": "A-single-dress",
+    "resultUrl": "/results/garment-swap-1796056357501-5ftmrp.jpg",
+    "dims": "768x1344",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 1,
+        "ms": 25259,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "The old gray t-shirt's collar/neckline is still visible around her neck beneath the black dress, leaving a ghost-like leftover layer."
+    }
+  },
+  {
+    "case": "B-two-night-bikini",
+    "resultUrl": "/results/garment-swap-1796056422993-2a8b85.jpg",
+    "dims": "1344x768",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 1,
+        "ms": 27129,
+        "status": "applied"
+      },
+      {
+        "i": 1,
+        "attempts": 1,
+        "ms": 28765,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": false,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": false,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Left woman's arms melt into the dress with no distinct hands, a red bikini strap remains visible on the right woman's neck, and the result is cropped tighter than the source."
+    }
+  },
+  {
+    "case": "C-man-suit",
+    "resultUrl": "/results/garment-swap-1796056483121-pixt75.jpg",
+    "dims": "864x1152",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 2,
+        "ms": 52621,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Ghost of the old white t-shirt collar/shoulders remains visible over the suit at the neckline, and the wristwatch from SOURCE disappeared."
+    }
+  }
+]

@@ -1,0 +1,76 @@
+{
+ "ts": 1796065530193,
+ "mode": "light",
+ "total": 11,
+ "passed": 11,
+ "failed": 0,
+ "durationMs": 2103,
+ "details": [
+  {
+   "tool": "تدوير",
+   "ok": true,
+   "detail": "/results/rotate-90-1796065528327-qdngsz.png",
+   "ms": 150
+  },
+  {
+   "tool": "قلب",
+   "ok": true,
+   "detail": "/results/flip-horizontal-1796065528431-u25sqg.png",
+   "ms": 66
+  },
+  {
+   "tool": "قص",
+   "ok": true,
+   "detail": "/results/crop-1796065528495-23gmdn.png",
+   "ms": 61
+  },
+  {
+   "tool": "ضبط الألوان",
+   "ok": true,
+   "detail": "/results/color-adjust-1796065528632-o2p7uf.png",
+   "ms": 138
+  },
+  {
+   "tool": "علامة مائية",
+   "ok": true,
+   "detail": "/results/watermark-1796065528795-zptxq6.png",
+   "ms": 162
+  },
+  {
+   "tool": "فلاتر",
+   "ok": true,
+   "detail": "/results/filter-grayscale-1796065528881-gut5gp.png",
+   "ms": 91
+  },
+  {
+   "tool": "حدة",
+   "ok": true,
+   "detail": "/results/sharpen-1796065529003-fbgmoh.png",
+   "ms": 120
+  },
+  {
+   "tool": "ضبابية",
+   "ok": true,
+   "detail": "/results/blur-1796065529102-kmcju1.png",
+   "ms": 100
+  },
+  {
+   "tool": "رفع الدقة",
+   "ok": true,
+   "detail": "/results/upscale-1796065529540-zlwddt.png",
+   "ms": 485
+  },
+  {
+   "tool": "تحويل صيغة",
+   "ok": true,
+   "detail": "/results/export-1796065529611-rz3t03.png",
+   "ms": 21
+  },
+  {
+   "tool": "كشف الوجوه (3030)",
+   "ok": true,
+   "detail": "ok",
+   "ms": 574
+  }
+ ]
+}

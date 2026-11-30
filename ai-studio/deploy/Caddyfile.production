@@ -1,0 +1,20 @@
+# Caddyfile.production — إنتاج AI Studio (يُنقل إلى /etc/caddy/Caddyfile بواسطة install-server.sh)
+#
+# ما يقدمه:
+#   - HTTPS قفل أخضر تلقائي (Let's Encrypt) بمجرد أن يشير DNS إلى السيرفر
+#   - تجديد الشهادة تلقائيًا — لا تدخل يدوي أبدًا
+#   - توجيه كل الزيارات إلى الموقع على :3000
+#   - خدمات 3030/3031 لا تظهر للخارج إطلاقًا: Caddy لا يعمل proxy لها،
+#     والجدار ufw يغلقها مباشرة (تتخاطب مع الموقع على localhost فقط)
+#
+# ملاحظة: ملف Caddyfile في جذر المستودع (منفذ :81) خاص ببيئة Z.ai Platform
+# ولا يُستخدم هنا إطلاقًا — هذا الملف هو نسخة السيرفر المستقلة.
+
+@@DOMAIN@@ {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000 {
+		header_up X-Real-IP {remote_host}
+		header_up X-Forwarded-For {remote_host}
+	}
+	# رفع الفيديوهات والصور الكبيرة — بدون حد افتراضي من Caddy؛ يُترك مفتوحًا عمدًا
+}

@@ -1,0 +1,26 @@
+# ai-studio-web.service — الموقع الرئيسي (Next.js standalone على :3000)
+# يُثبَّت في /etc/systemd/system/ بواسطة deploy/install-server.sh (الحقول @@ تُستبدل تلقائيًا)
+[Unit]
+Description=AI Studio Web — Next.js standalone (port 3000)
+# خدمتا بايثون تقلعان قبله حتى لا يقرر instrumentation تشغيلهما ببيئة خاطئة
+After=network-online.target ai-studio-faceswap.service ai-studio-objectremover.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@@USER@@
+Group=@@USER@@
+WorkingDirectory=@@APP_DIR@@
+Environment=NODE_ENV=production
+# .venv أولًا في المسار: instrumentation يجد python3 بكل الاعتماديات جاهزة
+Environment=PATH=@@APP_DIR@@/.venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+Environment=NODE_OPTIONS=--max-old-space-size=1792
+ExecStart=/bin/bash scripts/start-production.sh
+Restart=always
+RestartSec=5
+SuccessExitStatus=0 143
+TimeoutStopSec=40
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

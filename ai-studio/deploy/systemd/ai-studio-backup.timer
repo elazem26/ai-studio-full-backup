@@ -1,0 +1,14 @@
+# ai-studio-backup.timer — مؤقّت النسخ الاحتياطي اليومي الساعة 18:00
+# بتوقيت السيرفر المحلي — install-server.sh يضبط المنطقة الزمنية Asia/Riyadh
+# Persistent=true: إن كان السيرفر مطفأً وقت النسخة، تنفّذ فور إقلاعه
+[Unit]
+Description=AI Studio Daily Backup Timer (18:00 Asia/Riyadh)
+
+[Timer]
+OnCalendar=*-*-* 18:00:00
+Persistent=true
+RandomizedDelaySec=180
+Unit=ai-studio-backup.service
+
+[Install]
+WantedBy=timers.target

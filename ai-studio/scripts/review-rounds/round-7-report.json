@@ -1,0 +1,18 @@
+[
+  {
+    "case": "A-single-dress",
+    "error": "{\"url\":\"/results/garment-swap-1796061589549-dnag35.png\",\"path\":\"/home/z/my-project/data/results/garment-swap-1796061589549-dnag35.png\",\"width\":768,\"height\":1344,\"size\":1346022,\"method\":\"cloud-ai-garme"
+  },
+  {
+    "case": "B-two-night-bikini",
+    "error": "{\"url\":\"/results/garment-swap-1796061798015-hw2gor.png\",\"path\":\"/home/z/my-project/data/results/garment-swap-1796061798015-hw2gor.png\",\"width\":1344,\"height\":768,\"size\":2413567,\"method\":\"cloud-ai-garme"
+  },
+  {
+    "case": "C-man-suit",
+    "error": "{\"url\":\"/results/garment-swap-1796061952844-cq9ene.png\",\"path\":\"/home/z/my-project/data/results/garment-swap-1796061952844-cq9ene.png\",\"width\":864,\"height\":1152,\"size\":1325211,\"method\":\"cloud-ai-garme"
+  },
+  {
+    "case": "D-real-night",
+    "error": "{\"url\":\"/results/garment-swap-1796062059481-z0714t.png\",\"path\":\"/home/z/my-project/data/results/garment-swap-1796062059481-z0714t.png\",\"width\":446,\"height\":603,\"size\":282947,\"method\":\"cloud-ai-garment"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "case": "A-single-dress",
+    "resultUrl": "/results/garment-swap-1796052190450-x2vn24.jpg",
+    "dims": "768x1344",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 2,
+        "ms": 41726,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "The old gray t-shirt's collar is still visible at the neck beneath the black dress, leaving a ghosted second layer."
+    }
+  },
+  {
+    "case": "B-two-night-bikini",
+    "resultUrl": "/results/garment-swap-1796052409939-s3e6v7.jpg",
+    "dims": "1344x768",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 2,
+        "ms": 44193,
+        "status": "applied"
+      },
+      {
+        "i": 1,
+        "attempts": 3,
+        "ms": 74057,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": true,
+      "overall": "fail",
+      "reason": "Leftover red bikini straps from the original outfit are still visible around the right woman's neck above the new dress."
+    }
+  },
+  {
+    "case": "C-man-suit",
+    "resultUrl": "/results/garment-swap-1796052573713-554d2p.jpg",
+    "dims": "864x1152",
+    "applied": [
+      {
+        "i": 0,
+        "attempts": 3,
+        "ms": 65086,
+        "status": "applied"
+      }
+    ],
+    "verdict": {
+      "anatomyOk": true,
+      "oldOutfitGone": false,
+      "facesPreserved": true,
+      "framingPreserved": true,
+      "singleLayer": false,
+      "overall": "fail",
+      "reason": "Ghostly translucent white t-shirt remains visible around the collar and shoulders, blending into the suit jacket as a double-layer artifact."
+    }
+  }
+]
